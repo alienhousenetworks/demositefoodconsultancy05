@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact FlavourCraft Experts for food product development, FSSAI compliance consulting, sensory evaluation, or expert network membership.">
+    <title>Contact Us | FlavourCraft Experts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <div class="ambient-glow"></div>
+    <div class="ambient-glow-bottom"></div>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FLAVOURCRAFT<span>.</span><span class="logo-badge">FCE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services &amp; Expertise</a></li>
+                <li><a href="contact.html" class="active nav-cta">Book Consultation</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle Menu">&#x2630;</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="contact-section" class="reveal">
+            <h2>Book a Consultation</h2>
+            <p style="text-align:center;max-width:700px;margin:0 auto 3rem;color:var(--text-muted);">
+                Tell us about your project. Our food science team will review your requirements and respond within 24–48 business hours with a tailored proposal.
+            </p>
+
+            <div class="grid-2">
+                <!-- Form -->
+                <div class="glass-card">
+                    <div class="glass-card-content">
+                        <form id="consultation-form" action="#" method="POST" onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('form-success').style.display='block';">
+                            <div class="grid-2" style="gap:1.5rem;margin-bottom:0;">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" class="form-control" required placeholder="Priya">
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" class="form-control" required placeholder="Sharma">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Business Email *</label>
+                                <input type="email" id="email" class="form-control" required placeholder="priya@yourbrand.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" class="form-control" required placeholder="+91 98765 43210">
+                            </div>
+                            <div class="form-group">
+                                <label for="interest">Type of Inquiry *</label>
+                                <select id="interest" class="form-control" required>
+                                    <option value="" disabled selected>Select a service area</option>
+                                    <option value="npd">New Product Development</option>
+                                    <option value="flavour">Flavour &amp; Recipe Engineering</option>
+                                    <option value="compliance">FSSAI / Compliance Advisory</option>
+                                    <option value="sensory">Sensory Evaluation &amp; Shelf Life</option>
+                                    <option value="scale">Production Scale-Up</option>
+                                    <option value="export">Export Market Readiness</option>
+                                    <option value="network">Join Expert Network</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="description">Project Brief *</label>
+                                <textarea id="description" class="form-control" rows="5" required placeholder="Describe your product concept, current stage, target market, and key challenges..."></textarea>
+                            </div>
+                            <div class="form-group" style="display:flex;align-items:flex-start;gap:0.75rem;margin-top:1.5rem;">
+                                <input type="checkbox" id="privacy-agree" required style="margin-top:0.3rem;">
+                                <label for="privacy-agree" style="font-size:0.85rem;line-height:1.5;color:var(--text-muted);">
+                                    I agree to the <a href="privacy.html" style="color:var(--accent);text-decoration:none;">Privacy Policy &amp; Terms of Service</a> of FlavourCraft Experts.
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:1.5rem;">Submit Your Inquiry</button>
+                        </form>
+                        <div id="form-success" style="display:none;text-align:center;padding:3rem 1rem;">
+                            <div style="font-size:3rem;margin-bottom:1rem;">✅</div>
+                            <h3 style="color:var(--primary);margin-bottom:1rem;">Inquiry Received!</h3>
+                            <p>Thank you for reaching out. Our food science team will review your project and get back to you within 24–48 business hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div style="display:flex;flex-direction:column;gap:2rem;">
+                    <div class="glass-card">
+                        <div class="glass-card-content">
+                            <h3>Corporate Office</h3>
+                            <p style="margin-top:1rem;color:var(--text-muted);line-height:1.9;">
+                                <strong>FlavourCraft Experts Pvt. Ltd.</strong><br>
+                                (Formerly FlavourCraft Food Consultants)<br>
+                                India
+                            </p>
+                            <p style="color:var(--text-dim);font-size:0.88rem;">
+                                Registered under the Companies Act, 2013 (18 of 2013), Ministry of Corporate Affairs, Government of India. Limited by Shares.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="glass-card">
+                        <div class="glass-card-content">
+                            <h3>What to Expect</h3>
+                            <p style="color:var(--text-muted);margin-top:1rem;font-size:0.95rem;line-height:1.8;">
+                                🕐 <strong>Response:</strong> Within 24-48 business hours<br>
+                                📋 <strong>First Call:</strong> 45-min discovery session (complimentary)<br>
+                                📄 <strong>Proposal:</strong> Detailed scope &amp; timeline within 5 days<br>
+                                🤝 <strong>Engagement:</strong> Project kick-off upon agreement
+                            </p>
+                        </div>
+                    </div>
+                    <div class="glass-card">
+                        <div class="glass-card-content">
+                            <h3>Legal Jurisdiction</h3>
+                            <p style="margin-top:1rem;color:var(--text-muted);font-size:0.92rem;line-height:1.7;">
+                                All consulting agreements, intellectual property disputes, and contractual matters are subject to the exclusive jurisdiction of the courts of <strong>India</strong> under applicable law.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="reveal" style="border-top:1px solid var(--border-color);">
+            <h2>Frequently Asked Questions</h2>
+            <p style="text-align:center;max-width:600px;margin:0 auto;color:var(--text-muted);">Everything you need to know before working with FlavourCraft Experts.</p>
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">How long does a typical product development project take?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Timelines vary by complexity. A standard flavoured snack or sauce typically takes 6–10 weeks from brief to approved recipe. Functional food products requiring stability and efficacy testing may take 3–5 months. All timelines are defined upfront in your project agreement.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">Do you handle FSSAI registration on our behalf?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes. We provide end-to-end FSSAI support — from determining the correct license category and preparing all documentation, to liaising with the regulatory authority. We also provide labelling review to ensure your packaging meets all mandatory requirements before printing.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">Can you reformulate an existing product for export markets?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We regularly reformulate products to replace non-permitted additives, adjust nutritional profiles to meet EU or US standards, update allergen declarations, and revise packaging claims — ensuring your product clears customs and passes regulatory review in target export markets.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <span class="faq-question">What is the policy for independent food technologists joining your network?</span>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Qualified food technologists, flavour scientists, and regulatory experts are welcome to join our expert network. Applicants undergo a credential review process. A one-time administrative onboarding fee applies to cover credential validation and platform access. All members are bound by our NDA and IP protection policy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FlavourCraft Experts<span style="color:var(--primary);">.</span></h4>
+                <p class="footer-brand-desc">FlavourCraft Experts Pvt. Ltd. is a registered food consultancy under the Companies Act, Ministry of Corporate Affairs, Government of India.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services &amp; Expertise</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://linkedin.com" class="social-btn" aria-label="LinkedIn" target="_blank">in</a>
+                    <a href="https://instagram.com" class="social-btn" aria-label="Instagram" target="_blank">📷</a>
+                    <a href="https://facebook.com" class="social-btn" aria-label="Facebook" target="_blank">f</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 FlavourCraft Experts Pvt. Ltd. All Rights Reserved.</p>
+            <p>Designed by <a href="https://www.alienhousenetworks.com/" target="_blank">Alien House Networks</a> | Copyright Reserved</p>
+            <p>India | Subject to Local Jurisdiction</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FlavourCraft Experts — explore our food consultancy services: recipe development, FSSAI compliance, sensory evaluation, packaging, and more.">
+    <title>Services &amp; Expertise | FlavourCraft Experts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="cursor-glow"></div>
+    <div class="ambient-glow"></div>
+    <div class="ambient-glow-bottom"></div>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">FLAVOURCRAFT<span>.</span><span class="logo-badge">FCE</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html" class="active">Services &amp; Expertise</a></li>
+                <li><a href="contact.html" class="nav-cta">Book Consultation</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle Menu">&#x2630;</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="services-intro" class="reveal">
+            <h2>Our Food Consultancy Services</h2>
+            <p style="text-align:center;max-width:800px;margin:0 auto 3rem;color:var(--text-muted);">
+                From concept to consumer, we offer comprehensive services across recipe innovation, food safety, and commercial scaling. Use the filters to explore our specializations.
+            </p>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Services</button>
+                <button class="filter-btn" data-filter="recipe">Recipe &amp; NPD</button>
+                <button class="filter-btn" data-filter="compliance">Compliance &amp; Safety</button>
+                <button class="filter-btn" data-filter="scale">Scale &amp; Production</button>
+                <button class="filter-btn" data-filter="sensory">Sensory &amp; QC</button>
+            </div>
+
+            <div class="grid-3" id="services-grid">
+                <!-- Recipe & NPD -->
+                <div class="glass-card service-card show" data-category="recipe">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🍛</div>
+                        <h3>New Product Development</h3>
+                        <p>Full-cycle NPD from brief to bench — concept ideation, ingredient sourcing, prototype development, and recipe finalization with complete costing sheets.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="recipe">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🌶️</div>
+                        <h3>Flavour &amp; Spice Engineering</h3>
+                        <p>Custom masala blends, sauce formulations, seasoning powders, and flavour enhancers engineered for taste stability, heat resistance, and cost efficiency.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="recipe">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🍰</div>
+                        <h3>Bakery &amp; Confectionery R&amp;D</h3>
+                        <p>Artisan-to-industrial recipe scaling for breads, pastries, cookies, chocolates, and candies — including gluten-free, vegan, and low-sugar variants.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="recipe">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">💊</div>
+                        <h3>Functional Food Formulation</h3>
+                        <p>Development of nutraceutical-enriched foods — protein supplements, prebiotic snacks, adaptogen beverages — with bioavailability optimization and health claim support.</p>
+                    </div>
+                </div>
+
+                <!-- Compliance & Safety -->
+                <div class="glass-card service-card show" data-category="compliance">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">📜</div>
+                        <h3>FSSAI Licensing &amp; Approvals</h3>
+                        <p>Complete FSSAI registration, product approval, and labelling review — including Form A, Form B, and Central License applications across all food categories.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="compliance">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🛡️</div>
+                        <h3>HACCP System Design</h3>
+                        <p>Systematic hazard analysis, critical control point identification, monitoring procedures, and corrective action plans for your production facility.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="compliance">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🌐</div>
+                        <h3>Export Market Compliance</h3>
+                        <p>Product reformulation and documentation for EU (EFSA), US FDA, UK FSA, and GCC regulatory requirements — enabling international market entry.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="compliance">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🏷️</div>
+                        <h3>Nutritional Labelling</h3>
+                        <p>Accurate nutritional analysis, complete declaration matrix, allergen flagging, and FSSAI-compliant label design review for all packaged food products.</p>
+                    </div>
+                </div>
+
+                <!-- Scale & Production -->
+                <div class="glass-card service-card show" data-category="scale">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">🏭</div>
+                        <h3>Production Plant Layout</h3>
+                        <p>Hygienic food factory design — workflow zoning, equipment placement, CIP/SIP systems, and cold chain integration for dairy, bakery, and RTE facilities.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="scale">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">⚙️</div>
+                        <h3>Equipment Specification</h3>
+                        <p>Technical specifications for food processing machinery — mixers, extruders, pasteurizers, homogenizers, and packaging lines — with vendor comparison support.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="scale">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">📦</div>
+                        <h3>Contract Manufacturing Liaison</h3>
+                        <p>Co-man identification, audit, SOP creation, and quality agreement drafting to ensure your recipe is produced to specification by a third-party manufacturer.</p>
+                    </div>
+                </div>
+
+                <!-- Sensory & QC -->
+                <div class="glass-card service-card show" data-category="sensory">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">👅</div>
+                        <h3>Sensory Panel Evaluation</h3>
+                        <p>Structured descriptive analysis, hedonic scoring, and consumer preference mapping using trained panels to optimize flavour, texture, and appearance attributes.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="sensory">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">⏳</div>
+                        <h3>Shelf-Life Studies</h3>
+                        <p>Real-time and accelerated shelf-life testing (ASLT) — microbial counts, Aw measurement, organoleptic monitoring, and packaging performance evaluation.</p>
+                    </div>
+                </div>
+                <div class="glass-card service-card show" data-category="sensory">
+                    <div class="glass-card-content">
+                        <div class="icon-wrapper">📊</div>
+                        <h3>Quality Control System Design</h3>
+                        <p>In-process QC checkpoints, incoming material testing protocols, finished goods release criteria, and COA template development for consistent product quality.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consulting Process -->
+        <section id="process" class="reveal" style="border-top:1px solid var(--border-color);">
+            <h2>How We Engage</h2>
+            <div class="grid-3" style="margin-top:4rem;">
+                <div class="glass-card">
+                    <div class="glass-card-content">
+                        <div style="font-size:2.8rem;color:var(--accent);margin-bottom:1rem;font-family:var(--font-heading);font-weight:800;">01</div>
+                        <h3>Discovery Call</h3>
+                        <p>A complimentary 45-minute session to understand your product vision, target market, current challenges, and define a clear project scope and timeline.</p>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="glass-card-content">
+                        <div style="font-size:2.8rem;color:var(--accent);margin-bottom:1rem;font-family:var(--font-heading);font-weight:800;">02</div>
+                        <h3>R&amp;D &amp; Validation</h3>
+                        <p>We develop, test, and refine your product through bench formulation, sensory panels, shelf-life assessment, and nutritional analysis until it meets your brief.</p>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <div class="glass-card-content">
+                        <div style="font-size:2.8rem;color:var(--accent);margin-bottom:1rem;font-family:var(--font-heading);font-weight:800;">03</div>
+                        <h3>Launch &amp; Scale</h3>
+                        <p>From pilot runs to commercial production — we handle FSSAI documentation, packaging approvals, co-man liaison, and provide post-launch quality support.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>FlavourCraft Experts<span style="color:var(--primary);">.</span></h4>
+                <p class="footer-brand-desc">FlavourCraft Experts Pvt. Ltd. is a registered food consultancy under the Companies Act, Ministry of Corporate Affairs, Government of India.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services &amp; Expertise</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://linkedin.com" class="social-btn" aria-label="LinkedIn" target="_blank">in</a>
+                    <a href="https://instagram.com" class="social-btn" aria-label="Instagram" target="_blank">📷</a>
+                    <a href="https://facebook.com" class="social-btn" aria-label="Facebook" target="_blank">f</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 FlavourCraft Experts Pvt. Ltd. All Rights Reserved.</p>
+            <p>Designed by <a href="https://www.alienhousenetworks.com/" target="_blank">Alien House Networks</a> | Copyright Reserved</p>
+            <p>India | Subject to Local Jurisdiction</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
